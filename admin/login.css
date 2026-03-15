@@ -1,0 +1,128 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+body.login-page{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+    url("images/bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* ===== LOGIN CONTAINER ===== */
+.login-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+/* ===== LOGIN BOX ===== */
+.login-box{
+    width:380px;
+    padding:40px;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.2);
+
+    color:white;
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* ===== TITLE ===== */
+.login-box h1{
+    margin-bottom:25px;
+    font-size:26px;
+}
+
+/* ===== FORM GROUP ===== */
+.form-group{
+    text-align:left;
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:6px;
+    font-size:14px;
+}
+
+/* ===== INPUT ===== */
+.form-group input{
+    width:100%;
+    padding:12px;
+
+    border:none;
+    outline:none;
+
+    border-radius:6px;
+
+    background:rgba(255,255,255,0.15);
+    color:white;
+
+    transition:0.3s;
+}
+
+.form-group input:focus{
+    background:rgba(255,255,255,0.25);
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.btn-primary{
+    width:100%;
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+    color:white;
+    transition:0.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* ===== ERROR ===== */
+.alert-error{
+    background:#ff4b2b;
+    padding:10px;
+    border-radius:6px;
+    margin-bottom:20px;
+}
+
+/* ===== FOOTER ===== */
+.login-footer{
+    margin-top:20px;
+}
+
+.login-footer a{
+    color:#ddd;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.login-footer a:hover{
+    text-decoration:underline;
+}

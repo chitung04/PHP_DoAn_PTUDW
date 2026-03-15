@@ -1,0 +1,57 @@
+/* ===== POST DETAIL ===== */
+
+.post-detail{
+    max-width:900px;
+    margin:50px auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    line-height:1.8;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* TITLE */
+
+.post-detail h1{
+    font-size:34px;
+    margin-bottom:25px;
+    color:#222;
+    text-align:center;
+}
+
+/* IMAGE */
+
+.post-detail img{
+    width:auto;
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin:0 auto 30px auto;
+    border-radius:10px;
+}
+
+/* CONTENT */
+
+.post-detail p{
+    font-size:18px;
+    color:#444;
+    text-align:justify;
+    margin-bottom:35px;
+}
+
+/* BACK BUTTON */
+
+.post-detail a{
+    display:inline-block;
+    padding:10px 20px;
+    background:#000;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.post-detail a:hover{
+    background:#ff4d4d;
+}

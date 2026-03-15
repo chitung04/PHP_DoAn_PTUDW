@@ -1,0 +1,200 @@
+/* ================= CONTAINER ================= */
+
+.forum-container{
+max-width:900px;
+margin:40px auto;
+padding:0 10px;
+}
+
+/* ================= TITLE ================= */
+
+.forum-title{
+font-size:32px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+/* ================= BUTTON POST ================= */
+
+.btn-post{
+background:#4CAF50;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+margin-bottom:20px;
+font-weight:600;
+transition:0.2s;
+}
+
+.btn-post:hover{
+background:#43a047;
+}
+
+/* ================= POST FORM ================= */
+
+.post-form{
+display:none;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 12px rgba(0,0,0,0.08);
+margin-bottom:30px;
+}
+
+.post-form input,
+.post-form textarea{
+width:100%;
+padding:10px;
+margin-bottom:10px;
+border:1px solid #ddd;
+border-radius:6px;
+font-size:14px;
+}
+
+.post-form textarea{
+min-height:100px;
+resize:none;
+}
+
+.post-form button{
+background:#333;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.post-form button:hover{
+background:#000;
+}
+
+/* ================= LIST ================= */
+
+.forum-list{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* ================= CARD ================= */
+
+.forum-card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+transition:0.25s;
+}
+
+.forum-card:hover{
+transform:translateY(-3px);
+box-shadow:0 6px 20px rgba(0,0,0,0.12);
+}
+
+/* ================= HEADER ================= */
+
+.post-header{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:10px;
+}
+
+.avatar img{
+width:45px;
+height:45px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.user-info b{
+font-size:15px;
+}
+
+.user-info span{
+display:block;
+font-size:13px;
+color:#777;
+}
+
+/* ================= TITLE ================= */
+
+.post-title{
+margin:10px 0;
+font-size:20px;
+color:#222;
+}
+
+/* ================= CONTENT ================= */
+
+.post-content{
+color:#555;
+font-size:14px;
+line-height:1.5;
+}
+
+/* ================= IMAGE ================= */
+
+.post-image{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-top:12px;
+display:block;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.post-image:hover{
+transform:scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+
+.post-footer{
+margin-top:12px;
+padding-top:10px;
+border-top:1px solid #eee;
+display:flex;
+gap:20px;
+font-size:14px;
+color:#666;
+}
+
+.like{
+color:#4CAF50;
+font-weight:600;
+}
+
+.dislike{
+color:#f44336;
+font-weight:600;
+}
+
+/* ================= LINK ================= */
+
+.post-link{
+text-decoration:none;
+color:inherit;
+display:block;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.post-image{
+width:140px;
+height:140px;
+}
+
+.forum-title{
+font-size:26px;
+}
+
+}

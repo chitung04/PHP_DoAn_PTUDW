@@ -1,0 +1,111 @@
+.cart-page{
+width:1200px;
+margin:40px auto;
+}
+
+.cart-title{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.cart-table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+.cart-table th{
+background:#f5f5f5;
+padding:15px;
+text-align:center;
+}
+
+.cart-table td{
+padding:15px;
+border-bottom:1px solid #eee;
+text-align:center;
+}
+
+.cart-table img{
+width:80px;
+}
+
+.product-name{
+text-align:left;
+font-weight:500;
+}
+
+.price-total{
+color:#e30019;
+font-weight:bold;
+}
+
+/* nút xóa */
+
+.btn-delete{
+background:#ff4d4f;
+color:white;
+padding:6px 12px;
+text-decoration:none;
+border-radius:4px;
+}
+
+.btn-delete:hover{
+background:#d9363e;
+}
+
+/* bottom */
+
+.cart-bottom{
+margin-top:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.cart-total{
+font-size:20px;
+}
+
+.cart-total span{
+color:#e30019;
+font-weight:bold;
+}
+
+/* buttons */
+
+.cart-actions{
+display:flex;
+gap:15px;
+}
+
+.btn-back{
+padding:10px 20px;
+background:#ddd;
+text-decoration:none;
+color:black;
+border-radius:5px;
+}
+
+.btn-back:hover{
+background:#ccc;
+}
+
+.btn-checkout{
+padding:10px 20px;
+background:#e30019;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn-checkout:hover{
+background:#b80014;
+}
+
+/* empty */
+
+.cart-empty{
+text-align:center;
+padding:80px;
+}
